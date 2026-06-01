@@ -1,0 +1,74 @@
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header{
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .profile-pic{
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 15px;
+        }
+
+        section{
+            padding: 30px;
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        ul{
+            list-style: square;
+        }
+
+        .projects-container{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .project-card{
+            background: #eee;
+            padding: 20px;
+            border-radius: 10px;
+            width: 200px;
+        }
+
+        .btn{
+            display: inline-block;
+            padding: 8px 15px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        input, textarea, button{
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        footer{
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+        }
